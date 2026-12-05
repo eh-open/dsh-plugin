@@ -12,7 +12,7 @@
 
 **发现安全漏洞请走私有渠道,不要开公开 Issue:**
 
-- 首选:[GitHub 私有安全通告(Private vulnerability reporting)](https://github.com/eh-tools/dsh-plugin/security/advisories/new)
+- 首选:[GitHub 私有安全通告(Private vulnerability reporting)](https://github.com/eh-open/dsh-plugin/security/advisories/new)
 - 或发送邮件至仓库维护者(见 GitHub 组织页)。
 
 报告中请包含:

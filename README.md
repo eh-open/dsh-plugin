@@ -28,7 +28,7 @@
 前置:Node.js >= 20、已安装 DSH(`dsh` CLI)及 `web` profile。
 
 ```sh
-git clone https://github.com/eh-tools/dsh-plugin.git
+git clone https://github.com/eh-open/dsh-plugin.git
 cd dsh-plugin
 
 # <repo-abs-path> 换成克隆下来的仓库绝对路径(link: 要求绝对路径)
@@ -135,4 +135,4 @@ dsh plugin --profile web add link:<repo-abs-path>/plugins/batch-archive
 
 ## 协议
 
-[MIT](LICENSE) © 2025 [eh-tools](https://github.com/eh-tools)
+[MIT](LICENSE) © 2025 [eh-tools](https://github.com/eh-open)

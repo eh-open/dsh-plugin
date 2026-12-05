@@ -19,7 +19,7 @@
 - [pre-commit](https://pre-commit.com)(门禁)
 
 ```sh
-git clone https://github.com/eh-tools/dsh-plugin.git
+git clone https://github.com/eh-open/dsh-plugin.git
 cd dsh-plugin
 pnpm install
 pre-commit install        # 安装 pre-commit / pre-push / commit-msg 三个钩子
